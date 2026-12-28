@@ -1,30 +1,30 @@
 class Saboteur < Formula
   desc "Mutation testing for any language using LLMs on your diff"
   homepage "https://github.com/minikin/saboteur"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/minikin/saboteur/releases/download/v0.2.0/saboteur-aarch64-apple-darwin.tar.gz"
-      sha256 "9465f94d7558bf4f84bc9b6d9f99d0002868e8b7a3daf6f30956a26fba19b601"
+      url "https://github.com/minikin/saboteur/releases/download/v0.2.1/saboteur-aarch64-apple-darwin.tar.gz"
+      sha256 "d188f48f6f71395569cf9e9c7af778da1794d27a3c3286c85a70fadf924e20e2"
     end
 
     on_intel do
-      url "https://github.com/minikin/saboteur/releases/download/v0.2.0/saboteur-x86_64-apple-darwin.tar.gz"
-      sha256 "fde7aa8bb8392a2a15d9fde591f346b143b8a6797e98ff84967c7775097a1fa5"
+      url "https://github.com/minikin/saboteur/releases/download/v0.2.1/saboteur-x86_64-apple-darwin.tar.gz"
+      sha256 "f49246e2802fea8779f49e96eb621cef1496400a71437199534078a3e502f3f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/minikin/saboteur/releases/download/v0.2.0/saboteur-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9e7742a785f8bedca29ce944cb685b0263393d3d3c4aafbd3d7c66abaff49da6"
+      url "https://github.com/minikin/saboteur/releases/download/v0.2.1/saboteur-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d50ac027be6b1ae6a6245af91b580e893b1856543ec904ba9158bcab708da798"
     end
 
     on_intel do
-      url "https://github.com/minikin/saboteur/releases/download/v0.2.0/saboteur-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "47b9ff0ed2b926d46bdf8b33f007f5e16cf2c6e5cc8b5cabbe7ab73643491c61"
+      url "https://github.com/minikin/saboteur/releases/download/v0.2.1/saboteur-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "102bb69e421db1f0b36b0ef44251a780b77102c170386028602e823124d749f2"
     end
   end
 
